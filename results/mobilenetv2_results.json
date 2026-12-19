@@ -1,0 +1,20 @@
+{
+  "arch": "mobilenetv2",
+  "img_size": 32,
+  "best_epoch": 20,
+  "epochs_run": 20,
+  "test_accuracy": 0.9694052330045478,
+  "precision_macro": 0.9698852394102581,
+  "recall_macro": 0.9686985243100773,
+  "f1_macro": 0.9692419191749199,
+  "accuracy_nmnist": 0.9850042844901457,
+  "n_nmnist": 7002,
+  "accuracy_svhn": 0.958404673179575,
+  "n_svhn": 9929,
+  "inference_ms_per_image": 5.399341829810136,
+  "model_size_mb": 8.76832103729248,
+  "params_million": 2.236682,
+  "train_time_sec": 2236.217443704605,
+  "train_time_min": 37.27029072841008,
+  "gpu": "Tesla T4"
+}

@@ -1,0 +1,15 @@
+{
+  "arch": "lenet5",
+  "gpu": "Tesla T4",
+  "epochs_run": 20,
+  "train_time_s": 1239.0,
+  "params_M": 0.062,
+  "model_size_MB": 0.241,
+  "test_acc": 0.92836,
+  "test_precision_macro": 0.92823,
+  "test_recall_macro": 0.92654,
+  "test_f1_macro": 0.92732,
+  "test_acc_nmnist": 0.96558,
+  "test_acc_svhn": 0.9021,
+  "inference_ms_per_image": 0.49774
+}

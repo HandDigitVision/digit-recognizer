@@ -1,0 +1,23 @@
+{
+  "Model": "DenseNet (CBAM-DenseNet-56)",
+  "GPU": "NVIDIA A100-SXM4-40GB",
+  "Best_Epoch": 20,
+  "Test_Samples_All": 16931,
+  "Test_Samples_NMNIST": 7002,
+  "Test_Samples_SVHN": 9929,
+  "Overall_Accuracy_%": 97.22,
+  "NMNIST_Accuracy_%": 98.89,
+  "SVHN_Accuracy_%": 96.05,
+  "Macro_Precision_%": 97.23,
+  "Macro_Recall_%": 97.23,
+  "Macro_F1_%": 97.22,
+  "NMNIST_Macro_F1_%": 98.88,
+  "SVHN_Macro_F1_%": 95.92,
+  "Training_Time_sec": 1279.29,
+  "Training_Time_min": 21.32,
+  "Inference_Time_ms_per_img": 9.502,
+  "Inference_Time_std_ms": 0.202,
+  "Model_Size_MB": 2.27,
+  "Checkpoint_File_Size_MB": 2.26,
+  "Params_M": 0.5532
+}
